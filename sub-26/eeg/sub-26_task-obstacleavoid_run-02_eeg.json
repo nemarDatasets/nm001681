@@ -1,0 +1,16 @@
+{
+  "TaskName": "obstacleavoid",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 50,
+  "RecordingType": "continuous",
+  "EEGReference": "average",
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "n/a",
+  "RecordingDuration": 225.5,
+  "EEGChannelCount": 30,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

@@ -1,0 +1,18 @@
+{
+  "dataset_title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
+  "modality": "eeg",
+  "tier": "light",
+  "neuralreport_mode": "metadata_timeline_qc",
+  "n_subjects": 13,
+  "n_recordings": 49,
+  "n_recordings_discovered": 49,
+  "recording_hours": 2.8493055555555538,
+  "sampling_frequencies_hz": [
+    500.0
+  ],
+  "channel_counts": [
+    30
+  ],
+  "bad_channel_fraction": 0.0,
+  "qc_passed": true
+}
