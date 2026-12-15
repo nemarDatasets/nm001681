@@ -1,0 +1,63 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Marius N. Klug": {},
+    "Johannes A. Pullmann": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/7cz5n",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001681",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001681",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "294 MB (50 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Mobile EEG recordings from 13 participants performing real-world ambulatory obstacle avoidance, used to examine dissociable dynamic neural processes and early proactive control. The original epoched EEGLAB data were concatenated along time into continuous EDF files for BIDS compliance, covering about 2.8 hours across 49 recordings sampled at 500 Hz.",
+  "methods_description": "Original epoched EEGLAB .set files were concatenated along time to produce continuous EDF recordings in BIDS format, with no other signal modification. Conditions (near, free, far, pre) were mapped to runs 01-04.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mobile EEG"
+    },
+    {
+      "term": "obstacle avoidance"
+    },
+    {
+      "term": "proactive control"
+    },
+    {
+      "term": "ambulatory walking"
+    }
+  ],
+  "source_hash": "310179d5d0699e146c204d9f3b11c6ab2f8537e3d87fcac57f073b20d453d97b"
+}
