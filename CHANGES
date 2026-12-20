@@ -1,2 +1,6 @@
-1.0.0 2026-12-15
+1.0.1	2026-12-20
+  - Replaced the unsupported ethics "exempt" statement with a citation of the source study's documented ethics approval (Mustile et al., 2021, https://doi.org/10.1111/ejn.15120).
+  - Documented that the EDF files concatenate pre-epoched segments and are not continuous raw acquisitions; trial boundary and within-epoch timing tables are unavailable in this release. Original epoched EEGLAB .set files: https://osf.io/7cz5n/.
+  - Added the Directory layout section to README.md and ReferencesAndLinks to dataset_description.json.
+1.0.0	2026-12-15
   - Initial BIDS conversion from https://doi.org/10.17605/osf.io/7cz5n (Version 1). Concatenated epochs to continuous.

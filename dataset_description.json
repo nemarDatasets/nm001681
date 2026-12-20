@@ -14,8 +14,12 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0",
+  "ReferencesAndLinks": [
+    "https://osf.io/7cz5n/",
+    "https://doi.org/10.1111/ejn.15120"
+  ],
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "Source study: Mustile et al. (2021), European Journal of Neuroscience, https://doi.org/10.1111/ejn.15120. Approved by the General University Ethics Panel (GUEP) of the University of Stirling; conducted in accordance with the Declaration of Helsinki with written informed consent from all participants."
   ]
 }
