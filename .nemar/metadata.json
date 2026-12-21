@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
-  "description": "Mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, collected to study dynamic neural processes underlying proactive control. The BIDS release contains 30-channel EEG sampled at 500 Hz. The data are pre-epoched, not continuous: the originally epoched EEGLAB data were concatenated end to end into one EDF file per run (near, free, far, pre). Trial events and timing are not recoverable from this converted release; use the original EEGLAB .set files on OSF for that.",
-  "methods_description": "Mobile EEG (30 channels, 500 Hz) was recorded during ambulatory obstacle avoidance. Original epoched EEGLAB .set files were concatenated end to end into one EDF per run, with no other signal modification. The runs correspond to near, free, far and pre conditions.",
+  "description": "This dataset contains mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, originally reported in Mustile et al. (2021). Thirty-channel EEG was sampled at 500 Hz, and the original epoched EEGLAB data were concatenated into EDF files for each of four conditions (near, free, far, pre), mapped to runs 01-04. The data are pre-epoched rather than continuous, and no event or trigger information is included.",
+  "methods_description": "Mobile EEG was recorded with 30 channels at 500 Hz while participants performed an ambulatory obstacle avoidance task. Epochs from the original EEGLAB .set files were concatenated end to end into one EDF file per run without any other signal modification.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -109,5 +109,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "bb73c70a9f28a1b2a9f649fb8e6c891178a3a5e5e6eaa82836e0801213001f07"
+  "source_hash": "fc818d4e1dc9af09b3ace5ef01718c8d4ae1726352b1d2e28df1b1b3774cabf1"
 }
