@@ -1,5 +1,5 @@
 1.0.3	2026-12-21
-  - Removed legacy Marius N. Klug and Johannes A. Pullmann entries from .nemar/metadata.json authors so whole-repo metadata matches Mustile et al. (2021) OSF 7cz5n contributors.
+  - Removed two unverified author entries not on the OSF 7cz5n record from .nemar/metadata.json authors so whole-repo metadata matches Mustile et al. (2021) OSF 7cz5n contributors.
 
 1.0.2	2026-12-21
   - Replaced misattributed Authors with verified OSF 7cz5n contributors (Mustile et al., 2021) and updated SourceDatasets URL to https://osf.io/7cz5n/.
