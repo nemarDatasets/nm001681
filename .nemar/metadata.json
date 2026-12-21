@@ -1,14 +1,55 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
-  "description": "Mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, converted to BIDS from the original epoched EEGLAB files released with Mustile et al. (2021, European Journal of Neuroscience, doi:10.1111/ejn.15120). This is a derived, re-formatted release of the source study's data; the original study authors are not listed as BIDS authors here and should be credited by citing the source paper. Epochs for each condition (near, free, far, pre) were concatenated end to end into one EDF per run, so the recordings are not continuous raw acquisitions and carry no event markers. The data support investigation of early proactive control during walking and obstacle avoidance.",
-  "methods_description": "30-channel EEG was recorded at 500 Hz during ambulatory obstacle avoidance. Original epoched EEGLAB .set files were concatenated along time into one EDF per run (near/free/far/pre mapped to runs 01-04) with no other signal modification. About 2.85 hours of data across 49 recordings.",
+  "description": "Mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, collected to study dynamic neural processes underlying proactive control. The BIDS release contains 30-channel EEG sampled at 500 Hz. The data are pre-epoched, not continuous: the originally epoched EEGLAB data were concatenated end to end into one EDF file per run (near, free, far, pre). Trial events and timing are not recoverable from this converted release; use the original EEGLAB .set files on OSF for that.",
+  "methods_description": "Mobile EEG (30 channels, 500 Hz) was recorded during ambulatory obstacle avoidance. Original epoched EEGLAB .set files were concatenated end to end into one EDF per run, with no other signal modification. The runs correspond to near, free, far and pre conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Marius N. Klug": {},
-    "Johannes A. Pullmann": {}
+    "Johannes A. Pullmann": {},
+    "Magda Mustile": {
+      "orcid": "0000-0002-7903-3184",
+      "affiliations": [
+        {
+          "name": "Psychology Faculty of Natural Sciences University of Stirling  Stirling UK"
+        }
+      ]
+    },
+    "Magdalena Ietswaart": {
+      "orcid": "0000-0003-4576-9393",
+      "affiliations": [
+        {
+          "name": "Psychology Faculty of Natural Sciences University of Stirling  Stirling UK"
+        }
+      ]
+    },
+    "Dimitrios Kourtis": {
+      "orcid": "0000-0003-2535-6196",
+      "affiliations": [
+        {
+          "name": "Psychology Faculty of Natural Sciences University of Stirling  Stirling UK"
+        }
+      ]
+    },
+    "Simon Ladouce": {
+      "orcid": "0000-0001-6760-6240",
+      "affiliations": [
+        {
+          "name": "Institut Sup??rieur de l'A??ronautique et de l'Espace (ISAE)  Toulouse France"
+        }
+      ]
+    },
+    "Martin Gareth Edwards": {},
+    "David I Donaldson": {
+      "orcid": "0000-0002-8036-3455",
+      "affiliations": [
+        {
+          "name": "School of Psychology and Neuroscience University of St Andrews  St. Andrews UK"
+        }
+      ]
+    }
   },
   "keywords": [
     {
@@ -24,18 +65,12 @@
       "term": "proactive control"
     },
     {
-      "term": "ambulatory walking"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "term": "ambulatory cognition"
     },
     {
       "term": "Walking",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
     }
   ],
   "related_identifiers": [
@@ -76,5 +111,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4e4c48257e70763689a099b61725e04f225073c055cc4088cd99e05e2897f095"
+  "source_hash": "bb73c70a9f28a1b2a9f649fb8e6c891178a3a5e5e6eaa82836e0801213001f07"
 }
