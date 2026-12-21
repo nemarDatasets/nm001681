@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Replaced misattributed Authors with verified OSF 7cz5n contributors (Mustile et al., 2021) and updated SourceDatasets URL to https://osf.io/7cz5n/.
+
 1.0.1	2026-12-20
   - Replaced the unsupported ethics "exempt" statement with a citation of the source study's documented ethics approval (Mustile et al., 2021, https://doi.org/10.1111/ejn.15120).
   - Documented that the EDF files concatenate pre-epoched segments and are not continuous raw acquisitions; trial boundary and within-epoch timing tables are unavailable in this release. Original epoched EEGLAB .set files: https://osf.io/7cz5n/.

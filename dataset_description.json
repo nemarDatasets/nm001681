@@ -4,13 +4,16 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Marius N. Klug",
-    "Johannes A. Pullmann"
+    "Magda Mustile",
+    "Magdalena Ietswaart",
+    "Dimitrios Kourtis",
+    "Simon Ladouce",
+    "Martin Gareth Edwards",
+    "David I Donaldson"
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.17605/osf.io/7cz5n",
-      "URL": "https://doi.org/10.17605/osf.io/7cz5n",
+      "URL": "https://osf.io/7cz5n/",
       "Version": "1"
     }
   ],
@@ -18,7 +21,7 @@
     "https://osf.io/7cz5n/",
     "https://doi.org/10.1111/ejn.15120"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "Source study: Mustile et al. (2021), European Journal of Neuroscience, https://doi.org/10.1111/ejn.15120. Approved by the General University Ethics Panel (GUEP) of the University of Stirling; conducted in accordance with the Declaration of Helsinki with written informed consent from all participants."
   ]
