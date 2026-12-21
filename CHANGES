@@ -9,4 +9,4 @@
   - Documented that the EDF files concatenate pre-epoched segments and are not continuous raw acquisitions; trial boundary and within-epoch timing tables are unavailable in this release. Original epoched EEGLAB .set files: https://osf.io/7cz5n/.
   - Added the Directory layout section to README.md and ReferencesAndLinks to dataset_description.json.
 1.0.0	2026-12-15
-  - Initial BIDS conversion from https://doi.org/10.17605/osf.io/7cz5n (Version 1). Concatenated epochs to continuous.
+  - Initial BIDS conversion from https://doi.org/10.17605/osf.io/7cz5n (Version 1). Concatenated the pre-epoched segments into one EDF per run (not continuous raw; see 1.0.1).
