@@ -1,6 +1,6 @@
 # Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control
 
-Mobile EEG obstacle avoidance with epoched EEGLAB .set files concatenated into continuous BIDS raw for validation.
+Mobile EEG obstacle avoidance data converted from epoched EEGLAB .set files into pre-epoched EDF files, one per run (not continuous raw; see below).
 
 - Source: https://osf.io/7cz5n/ (OSF); DOI https://doi.org/10.17605/osf.io/7cz5n
 - Source study: Mustile et al. (2021), European Journal of Neuroscience, https://doi.org/10.1111/ejn.15120
