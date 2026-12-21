@@ -7,8 +7,6 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Marius N. Klug": {},
-    "Johannes A. Pullmann": {},
     "Magda Mustile": {
       "orcid": "0000-0002-7903-3184",
       "affiliations": [
@@ -37,7 +35,7 @@
       "orcid": "0000-0001-6760-6240",
       "affiliations": [
         {
-          "name": "Institut Sup??rieur de l'A??ronautique et de l'Espace (ISAE)  Toulouse France"
+          "name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE)  Toulouse France"
         }
       ]
     },
