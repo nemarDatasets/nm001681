@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
-  "description": "This dataset contains mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, originally reported in Mustile et al. (2021). Thirty-channel EEG was sampled at 500 Hz, and the original epoched EEGLAB data were concatenated into EDF files for each of four conditions (near, free, far, pre), mapped to runs 01-04. The data are pre-epoched rather than continuous, and no event or trigger information is included.",
-  "methods_description": "Mobile EEG was recorded with 30 channels at 500 Hz while participants performed an ambulatory obstacle avoidance task. Epochs from the original EEGLAB .set files were concatenated end to end into one EDF file per run without any other signal modification.",
+  "description": "Mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, originally reported to examine dissociable dynamic processes and early proactive control. This release converts the original epoched EEGLAB files into pre-epoched EDF files, one per run, with 30 EEG channels sampled at 500 Hz. Because epochs were concatenated and no trigger channel or events tables are included, trial timing must be recovered from the original source files.",
+  "methods_description": "Mobile EEG was recorded at 500 Hz from 30 channels during ambulatory obstacle avoidance. Conditions (near, free, far, pre) are mapped to runs 01-04. Epoched EEGLAB .set files were concatenated end to end into one EDF per run, with no other signal modification.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,12 +63,12 @@
       "term": "proactive control"
     },
     {
-      "term": "ambulatory cognition"
+      "term": "ambulatory walking"
     },
     {
-      "term": "Walking",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -109,5 +109,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fc818d4e1dc9af09b3ace5ef01718c8d4ae1726352b1d2e28df1b1b3774cabf1"
+  "source_hash": "8bfadbef74733ada984e462ab8a5d207f957857ebbf15c11e0e4af7ee3b4e608"
 }
