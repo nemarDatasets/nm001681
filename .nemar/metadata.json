@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control",
-  "description": "Mobile EEG recordings from 13 participants performing a real-world ambulatory obstacle avoidance task, originally reported to examine dissociable dynamic processes and early proactive control. This release converts the original epoched EEGLAB files into pre-epoched EDF files, one per run, with 30 EEG channels sampled at 500 Hz. Because epochs were concatenated and no trigger channel or events tables are included, trial timing must be recovered from the original source files.",
-  "methods_description": "Mobile EEG was recorded at 500 Hz from 30 channels during ambulatory obstacle avoidance. Conditions (near, free, far, pre) are mapped to runs 01-04. Epoched EEGLAB .set files were concatenated end to end into one EDF per run, with no other signal modification.",
+  "description": "Mobile EEG dataset recorded while participants performed real-world ambulatory obstacle avoidance, used to examine dissociable dynamic neural processes and early proactive control. This release contains 30-channel EEG at 500 Hz from 13 participants, converted from epoched EEGLAB files into concatenated pre-epoched EDF files, one per run. Continuous raw data and event tables are not included.",
+  "methods_description": "Mobile EEG (30 channels, 500 Hz) was recorded during ambulatory obstacle avoidance. Original epoched EEGLAB .set files were concatenated end to end into one EDF per run, covering near, free, far and pre conditions mapped to runs 01-04. No other signal modification was made.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,7 +51,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "mobile EEG"
@@ -66,9 +69,7 @@
       "term": "ambulatory walking"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "motor control"
     }
   ],
   "related_identifiers": [
@@ -109,5 +110,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8bfadbef74733ada984e462ab8a5d207f957857ebbf15c11e0e4af7ee3b4e608"
+  "source_hash": "4d70bd07ad997685254f05966ade91555ae02428084ab3a37fcd1ccc5ba42894"
 }
