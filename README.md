@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001681-blue)](https://doi.org/10.82901/nemar.nm001681)
+
 # Data from Mobile EEG reveals functionally dissociable dynamic processes supporting real-world ambulatory obstacle avoidance: Evidence for early proactive control
 
 Mobile EEG obstacle avoidance data converted from epoched EEGLAB .set files into pre-epoched EDF files, one per run (not continuous raw; see below).
